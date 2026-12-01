@@ -1,0 +1,30 @@
+# Python-generated files (also holds numba's compiled-kernel cache: *.nbi / *.nbc)
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Webcam settings saved while the demo runs (machine-specific; deleted on a clean exit)
+.camera_original_settings.json
+
+# Test / tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store

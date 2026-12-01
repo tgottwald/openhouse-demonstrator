@@ -1,0 +1,18 @@
+[project]
+name = "openhouse-demonstrator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numba>=0.68.1",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+]
+
+[project.scripts]
+openhouse-demonstrator = "openhouse_demonstrator:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
